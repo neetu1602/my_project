@@ -1,0 +1,4 @@
+  #Ignore the .env file to protect sensitive enviroment variable
+
+  
+  .env
